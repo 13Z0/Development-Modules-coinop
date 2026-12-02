@@ -1,0 +1,5 @@
+set_global_assignment -name VERILOG_FILE [file join $::quartus(qip_path) hdl/x6295.v]
+set_global_assignment -name VERILOG_FILE [file join $::quartus(qip_path) hdl/x6295_host.v]
+set_global_assignment -name VERILOG_FILE [file join $::quartus(qip_path) hdl/x6295_seq.v]
+set_global_assignment -name VERILOG_FILE [file join $::quartus(qip_path) hdl/x6295_voice.v]
+set_global_assignment -name VERILOG_FILE [file join $::quartus(qip_path) hdl/x6295_decode.v]

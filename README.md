@@ -29,6 +29,7 @@ Verified Verilog IP modules for FPGA-based applications. Each module reproduces 
 |--------|--------|-------------|-----|-------|---------|
 | [x8910](sound/x8910/) | General&nbsp;Instrument&nbsp;AY&#8209;3&#8209;8910 | Programmable&nbsp;Sound&nbsp;Generator | Yes | In&#8209;Progress² | Complete² |
 | [x76489](sound/x76489/) | Texas&nbsp;Instruments&nbsp;SN76489AN | Digital&nbsp;Complex&nbsp;Sound&nbsp;Generator | Yes | In&#8209;Progress² | Complete² |
+| [x6295](sound/x6295/) | OKI&nbsp;MSM6295 | 4&#8209;Channel&nbsp;ADPCM&nbsp;Speech&nbsp;Synthesizer | No | - | - |
 
 ### ASIC
 
@@ -66,7 +67,6 @@ These modules are in development or final verification, and several already run 
 | Module | Device | Description | Die | Trace | Netlist |
 |--------|--------|-------------|-----|-------|---------|
 | x5205 | OKI&nbsp;MSM5205 | ADPCM&nbsp;Speech&nbsp;Synthesizer | No | - | - |
-| x6295 | OKI&nbsp;MSM6295 | 4&#8209;Channel&nbsp;ADPCM&nbsp;Speech&nbsp;Synthesizer | No | - | - |
 | x2203 | Yamaha&nbsp;YM2203&nbsp;(OPN) | FM&nbsp;Sound&nbsp;Generator&nbsp;with&nbsp;SSG | Yes | In&#8209;Progress | No |
 | x2610 | Yamaha&nbsp;YM2610&nbsp;(OPNB) | FM&nbsp;Sound&nbsp;Generator&nbsp;with&nbsp;SSG&nbsp;and&nbsp;ADPCM | Yes | In&#8209;Progress | No |
 | x8950 | Yamaha&nbsp;Y8950&nbsp;(MSX&#8209;AUDIO) | FM&nbsp;Sound&nbsp;Generator&nbsp;with&nbsp;ADPCM | Yes | In&#8209;Progress | No |
